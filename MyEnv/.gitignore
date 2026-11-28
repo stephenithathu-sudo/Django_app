@@ -1,0 +1,17 @@
+# Created by venv; see https://docs.python.org/3/library/venv.html
+MyEnv/
+db.sqlite3
+create_admin.py
+db.sqlite3-journal
+__pycache__/
+*.pyc
+.env
+pyvenv.cfg
+# Created by venv;G see https://docs.python.org/3/library/venv.html
+MyEnv/
+db.sqlite3
+db.sqlite3-journal
+*.pyc
+__pycache__/
+.env
+venv/
